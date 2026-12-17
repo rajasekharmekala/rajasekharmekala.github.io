@@ -28,32 +28,30 @@
 - title: Experience
   type: time_table
   contents:
-    - title: Software Engineer — Agentic Systems & LLM Platforms (Adobe Brand Concierge)
-      institution: Adobe, Santa Clara, CA
-      year: Late 2024 - Present
+    - title: Senior AI Engineer (Feb 2026 - Present) & Software Engineer II (Dec 2024 - Feb 2026) — Adobe Brand Concierge
+      institution: Adobe, San Jose, CA
+      year: Dec 2024 - Present
       description:
-        - title: Core platform engineering for Adobe Brand Concierge across evaluation & optimization, multi-tenant agent runtimes, grounded attribution, guardrails, and ONNX retrieval for global enterprise deployments (semiconductors, SaaS, retail, travel/hospitality, sports/entertainment).
+        - title: Core platform engineering for Adobe Brand Concierge across evaluation & agent harnesses, multi-tenant runtimes, grounded RAG attribution, AI guardrails, and ONNX retrieval for global enterprise deployments (semiconductors, SaaS, retail, travel/hospitality, sports/entertainment).
           contents:
-            - "LLM Evaluation & Optimization Platform (Primary Contributor): Designed and built the offline/online evaluation and prompt-optimization platform—combining GEPA reflective prompt and judge optimization, tunable multi-judge rubrics, Judge Correlation Matrices, guardrail analysis, grounding calibration, and 50k-scale SQL Server staged datasets to govern production agent quality."
-            - "Multi-Tenant Agent Runtime & Tooling Architecture: Co-built the foundational FastAPI/MongoDB conversation runtime (SSE streaming, A2A integration, tenant/sandbox traffic isolation, engagement analytics) and engineered core subsystems in the successor PydanticAI platform—declarative tool/MCP capability schemas with pre/post hooks, configurable error-recovery policies, and manifest-driven multi-provider LLM profile routing."
-            - "Grounded Attribution, Guardrails & CPU ONNX Retrieval: Implemented document-first citation attribution with cross-turn persistence, multi-layered preflight decision guardrails, and tool-graph-aware system skills; extended CPU ONNX / Text Embeddings Inference (TEI) serving with INT8 quantization, custom E5 models, and batch reranking."
+            - "LLM Evaluation Harness & Optimization Platform (Primary Contributor): Architected and built the offline/online evaluation harness and prompt-optimization platform—combining GEPA reflective prompt and LLM-as-a-Judge optimization, tunable multi-judge rubrics, Judge Correlation Matrices, guardrail analysis, grounding calibration, and 50k-scale SQL Server staged datasets to govern production agent quality."
+            - "Multi-Tenant Agent Harness & Runtime Architecture: Co-built the foundational FastAPI/MongoDB conversation runtime (SSE streaming, A2A integration, tenant/sandbox traffic isolation, engagement analytics) and engineered core agent-harness subsystems in the successor PydanticAI platform—declarative tool/MCP capability schemas with pre/post hooks, deterministic error-recovery policies, structured execution trace contracts, and manifest-driven multi-provider LLM routing."
+            - "Grounded RAG, Preflight Guardrails & CPU ONNX Retrieval: Implemented document-first citation attribution with cross-turn persistence, multi-layered preflight AI guardrails, and tool-graph-aware system skills; extended CPU ONNX / Text Embeddings Inference (TEI) serving with INT8 quantization, custom E5 cross-encoder models, and batch reranking."
 
-    - title: Software Engineer — Adobe Journey Optimizer (AJO)
-      institution: Adobe, Santa Clara, CA
-      year: Jun 2023 - Nov 2024
+    - title: Software Engineer II — Adobe Journey Optimizer (AJO)
+      institution: Adobe, San Jose, CA
+      year: Dec 2023 - Dec 2024
       description:
         - title: Backend engineering, production runtime operations, and architectural design for Adobe Journey Optimizer authoring and execution systems.
           contents:
             - "Authoring & Conflict Detection Architecture: Built Java authoring and validation services for Campaign/Journey Conflict Detection integrating Accelerated Query Service (AQS) audience-overlap scoring, OLAC-aware caching, merge-policy lifecycle handling, and inbound channel orchestration (code-based experiences, content cards)."
             - "Runtime Operations, Scaling & Prioritization Design: Handled production on-call, infrastructure debugging, and scaling for the AJO journey runtime; drove technical proposals for message/journey prioritization and runtime SDK integration."
 
-    - title: Software Engineer
+    - title: Software Engineer (Aug 2023 - Nov 2023) & Intern (Summer 2022)
       institution: TruckX, Sunnyvale, CA
-      year: Jul 2022 - Jun 2023
+      year: Jun 2022 - Nov 2023
       description:
-        - Engineered resilient event-driven microservices processing high-frequency real-time IoT vehicle telemetry data at scale.
-        - Devised end-to-end telemetry solutions to track remote driving behaviors and enforce regulatory Hours-of-Service (HOS) compliance.
-        - Led the core engineering team in the successful architecture and production launch of ELD (Electronic Logging Device) trackers for the Canadian market.
+        - Engineered resilient event-driven microservices processing high-frequency real-time IoT vehicle telemetry data and enforcing regulatory Hours-of-Service (HOS) compliance; contributed to the architecture and production launch of Canadian ELD trackers.
 
     - title: Graduate Student Researcher
       institution: University of California, Irvine (Advisor - Dr. Sameer Singh)
@@ -124,9 +122,9 @@
 - title: Technical skills
   type: list
   contents:
-    - <u>AI & Agent Runtimes:</u> LLM Agent Architectures, PydanticAI, Model Context Protocol (MCP), ReAct, A2A Protocol, GEPA, Tool Calling, Multi-Agent Coordination, Prompt & Judge Optimization, Guardrails, Agent Sandboxing
+    - <u>AI & Agent Systems:</u> Agent Harnesses, Evaluation Harnesses, Multi-Agent Systems, PydanticAI, Model Context Protocol (MCP), A2A Protocol, GEPA, Tool Calling, Prompt & Judge Optimization, Preflight Guardrails, Agent Sandboxing
     - <u>Retrieval & Inference:</u> Grounded RAG, Cross-Encoder Reranking (E5, BGE), ONNX Runtime (ORT), INT8 Quantization, Text Embeddings Inference (TEI), Source Attribution, Vector Indices
-    - <u>Evaluation & ML:</u> LLM-as-a-Judge, Prediction-Powered Inference (PPI), Process Reward Models (PRMs), Span-level Evaluators, PyTorch, HuggingFace Transformers, Scikit-Learn
+    - <u>Evaluation & ML:</u> LLM-as-a-Judge, Span-level Evaluators, Replay Diagnostics, PyTorch, HuggingFace Transformers, Scikit-Learn
     - <u>Programming Languages:</u> Python, Java, C/C++, TypeScript, SQL, Bash, Scala
     - <u>Web & Distributed Systems:</u> FastAPI, asyncio, Pydantic, React, Node.js, Server-Sent Events (SSE), REST APIs, JSON-RPC, Kafka
     - <u>Databases:</u> Microsoft SQL Server (pymssql, bulk staging), MongoDB, PostgreSQL, Redis, MySQL
